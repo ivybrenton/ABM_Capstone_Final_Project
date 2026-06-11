@@ -1,0 +1,9 @@
+{
+  "invariants": "PASS",
+  "reproducibility": "PASS",
+  "edge_cases": "PASS",
+  "ablation": "PASS",
+  "sensitivity": "PASS",
+  "failures": [],
+  "all_passed": true
+}

@@ -1,0 +1,3 @@
+condition,strong_connection_count,mean_weight,activation_spread
+hebbian_only,1,0.219689,2
+hebbian_decay,1,0.025000,2

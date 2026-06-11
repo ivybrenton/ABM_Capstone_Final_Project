@@ -1,0 +1,88 @@
+ABM Neuron Network Simulation Run Log
+Timestamp (UTC): 2026-06-11T20:04:49.682555+00:00
+Random seed: 42
+
+Parameters:
+{
+  "grid_size": 5,
+  "learning_rate": 0.05,
+  "decay_rate": 0.01,
+  "activation_threshold": 0.5,
+  "training_trials": 100,
+  "spreading_steps": 5,
+  "random_seed": 42,
+  "initial_weight_min": 0.15,
+  "initial_weight_max": 0.25,
+  "strong_connection_threshold": 0.7,
+  "post_training_spreading_steps": 5,
+  "use_decay": false
+}
+
+Hebbian only metrics:
+{
+  "strong_connection_count": 1,
+  "mean_weight": 0.21968904427238972,
+  "activation_spread": 2,
+  "max_weight": 1.0,
+  "min_weight": 0.1506498759678061,
+  "weight_std": 0.12829213998027733,
+  "trained_pathway_weight": 1.0,
+  "trained_pathway_among_strongest": true,
+  "pathway_edge_weights": {
+    "center_upper": 1.0,
+    "upper_neighbor_2": 0.22364712141640125,
+    "upper_neighbor_12": 1.0,
+    "upper_neighbor_6": 0.15265359696838635,
+    "upper_neighbor_8": 0.21498844377795231,
+    "center_neighbor_17": 0.1840250516517992,
+    "center_neighbor_11": 0.21981393949882266,
+    "center_neighbor_13": 0.16554794998117814
+  }
+}
+
+Hebbian + decay metrics:
+{
+  "strong_connection_count": 1,
+  "mean_weight": 0.025,
+  "activation_spread": 2,
+  "max_weight": 1.0,
+  "min_weight": 0.0,
+  "weight_std": 0.15612494995995996,
+  "trained_pathway_weight": 1.0,
+  "trained_pathway_among_strongest": true,
+  "pathway_edge_weights": {
+    "center_upper": 1.0,
+    "upper_neighbor_2": 0.0,
+    "upper_neighbor_12": 1.0,
+    "upper_neighbor_6": 0.0,
+    "upper_neighbor_8": 0.0,
+    "center_neighbor_17": 0.0,
+    "center_neighbor_11": 0.0,
+    "center_neighbor_13": 0.0
+  }
+}
+
+Comparison:
+{
+  "strong_connection_delta": 0,
+  "mean_weight_delta": 0.19468904427238973,
+  "activation_spread_delta": 0
+}
+
+Verification:
+{
+  "invariants": "PASS",
+  "reproducibility": "PASS",
+  "edge_cases": "PASS",
+  "ablation": "PASS",
+  "sensitivity": "PASS",
+  "failures": [],
+  "all_passed": true
+}
+
+Saved files:
+  /workspace/repo/abm-project/results/summary_metrics.json
+  /workspace/repo/abm-project/results/summary_metrics.csv
+  /workspace/repo/abm-project/results/condition_hebbian_only.json
+  /workspace/repo/abm-project/results/condition_hebbian_decay.json
+  /workspace/repo/abm-project/results/verification_report.json
